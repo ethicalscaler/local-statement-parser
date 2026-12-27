@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+.DS_Store
+# Statements are private. Never commit one, not even as a test file.
+*.pdf
+*.csv
+*.xls
+*.xlsx
