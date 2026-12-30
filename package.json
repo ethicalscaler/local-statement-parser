@@ -1,0 +1,20 @@
+{
+  "name": "local-statement-parser",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Local US positions CSV and quick-paste parser for a network-isolated browser worker",
+  "scripts": {
+    "build": "bun scripts/build-parser.ts",
+    "test": "bun run build && vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "papaparse": "5.5.3" },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "@types/node": "^24.0.0",
+    "@types/papaparse": "5.5.3",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
